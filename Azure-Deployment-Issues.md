@@ -1,0 +1,1 @@
+Trying to use Azure resources to host the test site before I work on the actual one. Having issues with this. Deployments pass but I'm getting 503's from the site. Tried to deploy from a different branch than main but that didn't help. Think it's some of the azure => github setup. Or something missing from the repo. Will give it a go next time lmao.
